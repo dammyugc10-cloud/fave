@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f7f4" />
+    <title>Fave — Digital Marketing Consultant</title>
+    <meta name="description" content="Shopify, ecommerce, website development, SEO and digital marketing services." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="partner-banner">
+        <div class="partner-inner">
+          <div class="bag-mark" aria-hidden="true">
+            <span>S</span>
+          </div>
+          <div class="partner-wordmark"><strong>shopify</strong><em>partner</em></div>
+          <span class="verified-round">✓</span>
+        </div>
+      </header>
+
+      <div class="page-shell">
+        <aside class="profile-card">
+          <div class="profile-sticky">
+            <div class="profile-photo"><img src="public/profile.jpg" alt="Fave" /></div>
+            <h1>Fave</h1>
+            <div class="profile-rating">
+              <span class="star-rating">★ 5.0</span>
+              <span class="badge verified">✓ Verified</span>
+              <span class="badge top-rated">◆ Top Rated</span>
+            </div>
+            <p class="tagline">I build ecommerce systems that turn browsers into buyers.</p>
+            <div class="profile-meta">
+              <span>⌖ Apinnite, Nigeria</span>
+              <span><b class="upwork">u</b> Upwork specialist</span>
+            </div>
+            <button class="contact-button" data-jump="contact">Contact me</button>
+            <p class="response-time">Usually responds within 1 hour</p>
+          </div>
+        </aside>
+
+        <section class="content-card">
+          <nav class="tabs" aria-label="Profile sections">
+            <button class="active" data-tab="about">About</button>
+            <button data-tab="services">Services</button>
+            <button data-tab="reviews">Reviews</button>
+            <button data-tab="portfolio">Portfolio</button>
+            <button data-tab="contact">Contact</button>
+          </nav>
+
+          <div class="tab-content">
+            <div class="tab-panel active" id="about">
+              <section>
+                <h2>About me</h2>
+                <h3>Digital Marketing & Ecommerce Expert</h3>
+                <p class="about-text">I help brands build memorable ecommerce experiences, launch high-converting campaigns, and scale sustainably. From Shopify development and product strategy to paid ads and automation, I bring the technical and creative expertise needed to move your business forward.</p>
+                <button class="read-more">Read more</button>
+              </section>
+              <section>
+                <h2>Skills</h2>
+                <div class="skill-pills">
+                  <span>Shopify store design</span><span>Ecommerce development</span><span>Web development</span>
+                  <span>AI automation</span><span>TikTok Ads</span><span>Instagram Ads</span>
+                  <span>SEO</span><span>Email marketing</span><span>Product research</span>
+                  <button>+12 more</button>
+                </div>
+              </section>
+              <section class="metrics">
+                <div><strong>$2M+</strong><span>Revenue influenced</span></div>
+                <div><strong>150+</strong><span>Projects delivered</span></div>
+                <div><strong>98%</strong><span>Job success</span></div>
+                <div><strong>7 yrs</strong><span>Experience</span></div>
+              </section>
+            </div>
+
+            <div class="tab-panel" id="services">
+              <h2>Services</h2>
+              <div class="service-grid" id="serviceGrid"></div>
+            </div>
+
+            <div class="tab-panel" id="reviews">
+              <div class="reviews-layout">
+                <aside class="review-summary">
+                  <h2>Client reviews</h2>
+                  <strong>5.0</strong>
+                  <div class="stars">★★★★★</div>
+                  <div class="rating-bars">
+                    <div class="rating-bar"><span>5 stars</span><div><i style="width:100%"></i></div><small>100%</small></div>
+                    <div class="rating-bar"><span>4 stars</span><div><i style="width:0%"></i></div><small>0%</small></div>
+                    <div class="rating-bar"><span>3 stars</span><div><i style="width:0%"></i></div><small>0%</small></div>
+                  </div>
+                  <div class="review-quality">
+                    <span>Quality <b>5.0</b></span>
+                    <span>Communication <b>5.0</b></span>
+                    <span>Professionalism <b>5.0</b></span>
+                  </div>
+                </aside>
+                <div>
+                  <div class="review-heading"><h3>Featured review</h3><div>
+                    <button id="prevReview" aria-label="Previous review">‹</button>
+                    <button id="nextReview" aria-label="Next review">›</button>
+                  </div></div>
+                  <article class="featured-review" id="featuredReview"></article>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="portfolio">
+              <div class="portfolio-heading">
+                <div><h2>Selected work</h2><p>Recent ecommerce and marketing projects</p></div>
+                <select id="sortProjects" aria-label="Sort projects"><option value="latest">Latest first</option><option value="az">Name A–Z</option></select>
+              </div>
+              <div class="category-pills" id="categoryPills"></div>
+              <div class="portfolio-grid" id="portfolioGrid"></div>
+            </div>
+
+            <div class="tab-panel" id="contact">
+              <h2>Let's work together</h2>
+              <div class="contact-layout">
+                <div class="contact-details">
+                  <h3>Contact details</h3>
+                  <div class="contact-row"><span>✉</span><div><b>Email</b><a href="mailto:admin@gbadegesin.dev">admin@gbadegesin.dev</a></div></div>
+                  <div class="contact-row"><span>☎</span><div><b>Phone</b><a href="tel:+2348107437191">+234 810 743 7191</a></div></div>
+                  <div class="contact-row"><span>⌖</span><div><b>Location</b><em>Apinnite, Nigeria</em></div></div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                  <label>Name<input name="name" required placeholder="Your name" /></label>
+                  <label>Email<input name="email" type="email" required placeholder="you@company.com" /></label>
+                  <label>Tell me about your project<textarea name="message" required rows="5" placeholder="Project details"></textarea></label>
+                  <button type="submit">Send message →</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <footer>
+        <p>© 2026 Fave Marketing Concepts</p>
+        <div><a href="#">LinkedIn</a><a href="#">Upwork</a><a href="mailto:admin@gbadegesin.dev">Email</a></div>
+      </footer>
+
+      <button class="chat-fab" id="chatFab" aria-label="Chat on WhatsApp">•••</button>
+      <div class="chat-window" id="chatWindow" aria-hidden="true">
+        <div class="chat-header"><div><strong>Chat with Fave</strong><span>Usually replies within minutes</span></div><button id="closeChat" aria-label="Close chat">×</button></div>
+        <div class="chat-form" id="chatForm">
+          <h3>Hi there 👋</h3>
+          <p>How can I help you?</p>
+          <input id="chatMessage" placeholder="Type your message..." />
+          <button id="sendChat">Send message</button>
+        </div>
+      </div>
+    </main>
+    <div class="modal-backdrop" id="projectModal" aria-hidden="true"></div>
+    <script src="script.js"></script>
+  </body>
+</html>

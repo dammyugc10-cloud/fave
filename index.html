@@ -1,161 +1,256 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f6f7f4" />
-    <title>Fave — Digital Marketing Consultant</title>
-    <meta name="description" content="Shopify, ecommerce, website development, SEO and digital marketing services." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <main class="app">
-      <header class="partner-banner">
-        <div class="partner-inner">
-          <div class="bag-mark" aria-hidden="true">
-            <span>S</span>
-          </div>
-          <div class="partner-wordmark"><strong>shopify</strong><em>partner</em></div>
-          <span class="verified-round">✓</span>
-        </div>
-      </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Doe — Software Engineer</title>
+  <meta name="description" content="Portfolio of Alex Doe, a software engineer building web applications and developer tools." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <a href="#hero" class="logo">&lt;ad /&gt;</a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
 
-      <div class="page-shell">
-        <aside class="profile-card">
-          <div class="profile-sticky">
-            <div class="profile-photo"><img src="public/profile.jpg" alt="Fave" /></div>
-            <h1>Fave</h1>
-            <div class="profile-rating">
-              <span class="star-rating">★ 5.0</span>
-              <span class="badge verified">✓ Verified</span>
-              <span class="badge top-rated">◆ Top Rated</span>
-            </div>
-            <p class="tagline">I build ecommerce systems that turn browsers into buyers.</p>
-            <div class="profile-meta">
-              <span>⌖ Apinnite, Nigeria</span>
-              <span><b class="upwork">u</b> Upwork specialist</span>
-            </div>
-            <button class="contact-button" data-jump="contact">Contact me</button>
-            <p class="response-time">Usually responds within 1 hour</p>
-          </div>
-        </aside>
-
-        <section class="content-card">
-          <nav class="tabs" aria-label="Profile sections">
-            <button class="active" data-tab="about">About</button>
-            <button data-tab="services">Services</button>
-            <button data-tab="reviews">Reviews</button>
-            <button data-tab="portfolio">Portfolio</button>
-            <button data-tab="contact">Contact</button>
-          </nav>
-
-          <div class="tab-content">
-            <div class="tab-panel active" id="about">
-              <section>
-                <h2>About me</h2>
-                <h3>Digital Marketing & Ecommerce Expert</h3>
-                <p class="about-text">I help brands build memorable ecommerce experiences, launch high-converting campaigns, and scale sustainably. From Shopify development and product strategy to paid ads and automation, I bring the technical and creative expertise needed to move your business forward.</p>
-                <button class="read-more">Read more</button>
-              </section>
-              <section>
-                <h2>Skills</h2>
-                <div class="skill-pills">
-                  <span>Shopify store design</span><span>Ecommerce development</span><span>Web development</span>
-                  <span>AI automation</span><span>TikTok Ads</span><span>Instagram Ads</span>
-                  <span>SEO</span><span>Email marketing</span><span>Product research</span>
-                  <button>+12 more</button>
-                </div>
-              </section>
-              <section class="metrics">
-                <div><strong>$2M+</strong><span>Revenue influenced</span></div>
-                <div><strong>150+</strong><span>Projects delivered</span></div>
-                <div><strong>98%</strong><span>Job success</span></div>
-                <div><strong>7 yrs</strong><span>Experience</span></div>
-              </section>
-            </div>
-
-            <div class="tab-panel" id="services">
-              <h2>Services</h2>
-              <div class="service-grid" id="serviceGrid"></div>
-            </div>
-
-            <div class="tab-panel" id="reviews">
-              <div class="reviews-layout">
-                <aside class="review-summary">
-                  <h2>Client reviews</h2>
-                  <strong>5.0</strong>
-                  <div class="stars">★★★★★</div>
-                  <div class="rating-bars">
-                    <div class="rating-bar"><span>5 stars</span><div><i style="width:100%"></i></div><small>100%</small></div>
-                    <div class="rating-bar"><span>4 stars</span><div><i style="width:0%"></i></div><small>0%</small></div>
-                    <div class="rating-bar"><span>3 stars</span><div><i style="width:0%"></i></div><small>0%</small></div>
-                  </div>
-                  <div class="review-quality">
-                    <span>Quality <b>5.0</b></span>
-                    <span>Communication <b>5.0</b></span>
-                    <span>Professionalism <b>5.0</b></span>
-                  </div>
-                </aside>
-                <div>
-                  <div class="review-heading"><h3>Featured review</h3><div>
-                    <button id="prevReview" aria-label="Previous review">‹</button>
-                    <button id="nextReview" aria-label="Next review">›</button>
-                  </div></div>
-                  <article class="featured-review" id="featuredReview"></article>
-                </div>
-              </div>
-            </div>
-
-            <div class="tab-panel" id="portfolio">
-              <div class="portfolio-heading">
-                <div><h2>Selected work</h2><p>Recent ecommerce and marketing projects</p></div>
-                <select id="sortProjects" aria-label="Sort projects"><option value="latest">Latest first</option><option value="az">Name A–Z</option></select>
-              </div>
-              <div class="category-pills" id="categoryPills"></div>
-              <div class="portfolio-grid" id="portfolioGrid"></div>
-            </div>
-
-            <div class="tab-panel" id="contact">
-              <h2>Let's work together</h2>
-              <div class="contact-layout">
-                <div class="contact-details">
-                  <h3>Contact details</h3>
-                  <div class="contact-row"><span>✉</span><div><b>Email</b><a href="mailto:admin@gbadegesin.dev">admin@gbadegesin.dev</a></div></div>
-                  <div class="contact-row"><span>☎</span><div><b>Phone</b><a href="tel:+2348107437191">+234 810 743 7191</a></div></div>
-                  <div class="contact-row"><span>⌖</span><div><b>Location</b><em>Apinnite, Nigeria</em></div></div>
-                </div>
-                <form class="contact-form" id="contactForm">
-                  <label>Name<input name="name" required placeholder="Your name" /></label>
-                  <label>Email<input name="email" type="email" required placeholder="you@company.com" /></label>
-                  <label>Tell me about your project<textarea name="message" required rows="5" placeholder="Project details"></textarea></label>
-                  <button type="submit">Send message →</button>
-                </form>
-              </div>
-            </div>
-          </div>
-        </section>
+  <main>
+    <section class="hero" id="hero">
+      <p class="hero-greeting">Hi, my name is</p>
+      <h1>Alex Doe.</h1>
+      <h2 class="hero-subtitle">I build things for the web.</h2>
+      <p class="hero-description">
+        I'm a software engineer based in San Francisco, specializing in building
+        (and occasionally designing) exceptional digital experiences. Currently
+        focused on building accessible, human-centered products.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View my work</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
       </div>
+    </section>
 
-      <footer>
-        <p>© 2026 Fave Marketing Concepts</p>
-        <div><a href="#">LinkedIn</a><a href="#">Upwork</a><a href="mailto:admin@gbadegesin.dev">Email</a></div>
-      </footer>
-
-      <button class="chat-fab" id="chatFab" aria-label="Chat on WhatsApp">•••</button>
-      <div class="chat-window" id="chatWindow" aria-hidden="true">
-        <div class="chat-header"><div><strong>Chat with Fave</strong><span>Usually replies within minutes</span></div><button id="closeChat" aria-label="Close chat">×</button></div>
-        <div class="chat-form" id="chatForm">
-          <h3>Hi there 👋</h3>
-          <p>How can I help you?</p>
-          <input id="chatMessage" placeholder="Type your message..." />
-          <button id="sendChat">Send message</button>
+    <section class="section" id="about">
+      <h2 class="section-title"><span class="section-number">01.</span> About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Hello! I'm Alex, a developer who enjoys turning complex problems into
+            simple, beautiful solutions. My journey started in 2019 when I built my
+            first website to track my workouts — and I've been hooked ever since.
+          </p>
+          <p>
+            Since then, I've worked across startups and established companies,
+            shipping products end-to-end: from API design and database schemas to
+            pixel-perfect frontends and CI pipelines.
+          </p>
+          <p>
+            When I'm not coding, you'll find me hiking, contributing to open source,
+            or writing about what I learn.
+          </p>
+        </div>
+        <div class="about-facts">
+          <div class="fact-card">
+            <span class="fact-number" data-count="5">0</span>
+            <span class="fact-label">Years of experience</span>
+          </div>
+          <div class="fact-card">
+            <span class="fact-number" data-count="24">0</span>
+            <span class="fact-label">Projects shipped</span>
+          </div>
+          <div class="fact-card">
+            <span class="fact-number" data-count="12">0</span>
+            <span class="fact-label">Open source contributions</span>
+          </div>
         </div>
       </div>
-    </main>
-    <div class="modal-backdrop" id="projectModal" aria-hidden="true"></div>
-    <script src="script.js"></script>
-  </body>
+    </section>
+
+    <section class="section" id="skills">
+      <h2 class="section-title"><span class="section-number">02.</span> Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Frontend</h3>
+          <ul>
+            <li>JavaScript / TypeScript</li>
+            <li>React, Vue</li>
+            <li>HTML5 &amp; CSS3</li>
+            <li>Tailwind CSS</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Backend</h3>
+          <ul>
+            <li>Node.js, Express</li>
+            <li>Python, FastAPI</li>
+            <li>PostgreSQL, MongoDB</li>
+            <li>REST &amp; GraphQL APIs</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Tools &amp; Infra</h3>
+          <ul>
+            <li>Git &amp; GitHub Actions</li>
+            <li>Docker</li>
+            <li>AWS, Vercel</li>
+            <li>Jest, Playwright</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <h2 class="section-title"><span class="section-number">03.</span> Projects</h2>
+      <div class="projects-grid" id="projectsGrid">
+        <article class="project-card">
+          <div class="project-top">
+            <div class="folder-icon">📁</div>
+            <div class="project-links">
+              <a href="https://github.com/yourname/project-one" aria-label="Source code">GitHub</a>
+              <a href="#" aria-label="Live demo">Live</a>
+            </div>
+          </div>
+          <h3>DevBoard</h3>
+          <p>
+            A kanban board for developers that syncs issues from GitHub and Linear.
+            Real-time updates via WebSockets and offline-first state management.
+          </p>
+          <ul class="tech-list">
+            <li>React</li><li>TypeScript</li><li>Node.js</li><li>Socket.io</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="folder-icon">📁</div>
+            <div class="project-links">
+              <a href="https://github.com/yourname/project-two" aria-label="Source code">GitHub</a>
+              <a href="#" aria-label="Live demo">Live</a>
+            </div>
+          </div>
+          <h3>Snippetly</h3>
+          <p>
+            A code snippet manager with syntax highlighting, tags, and full-text
+            search. CLI and browser extension included.
+          </p>
+          <ul class="tech-list">
+            <li>Vue</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="folder-icon">📁</div>
+            <div class="project-links">
+              <a href="https://github.com/yourname/project-three" aria-label="Source code">GitHub</a>
+              <a href="#" aria-label="Live demo">Live</a>
+            </div>
+          </div>
+          <h3>Wavely</h3>
+          <p>
+            An audio visualizer web app that renders real-time waveforms from the
+            microphone using the Web Audio API and canvas.
+          </p>
+          <ul class="tech-list">
+            <li>JavaScript</li><li>Web Audio API</li><li>Canvas</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="folder-icon">📁</div>
+            <div class="project-links">
+              <a href="https://github.com/yourname/project-four" aria-label="Source code">GitHub</a>
+              <a href="#" aria-label="Live demo">Live</a>
+            </div>
+          </div>
+          <h3>PathFinder</h3>
+          <p>
+            An interactive pathfinding algorithm playground — visualize A*, Dijkstra,
+            and BFS with adjustable maze generation.
+          </p>
+          <ul class="tech-list">
+            <li>React</li><li>Algorithms</li><li>Tailwind CSS</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <h2 class="section-title"><span class="section-number">04.</span> Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="timeline-date">2023 — Present</span>
+          <h3>Senior Software Engineer · TechCorp</h3>
+          <p>
+            Lead a team of 4 building a customer analytics platform. Reduced p95 API
+            latency by 60% and shipped a self-serve onboarding flow used by 10k+ users.
+          </p>
+          <ul class="tech-list">
+            <li>TypeScript</li><li>Node.js</li><li>AWS</li>
+          </ul>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-date">2021 — 2023</span>
+          <h3>Software Engineer · StartupLab</h3>
+          <p>
+            Built and maintained the core web app from MVP to Series A. Introduced
+            end-to-end testing and cut deployment time from 30 minutes to 5.
+          </p>
+          <ul class="tech-list">
+            <li>React</li><li>Python</li><li>Docker</li>
+          </ul>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-date">2020 — 2021</span>
+          <h3>Frontend Developer Intern · WebWorks</h3>
+          <p>
+            Implemented responsive UI components and improved the marketing site's
+            Lighthouse performance score from 61 to 97.
+          </p>
+          <ul class="tech-list">
+            <li>HTML/CSS</li><li>JavaScript</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2 class="section-title"><span class="section-number">05.</span> Contact</h2>
+      <div class="contact-inner">
+        <p class="contact-lead">
+          I'm currently open to new opportunities and interesting projects.
+          Whether you have a question or just want to say hi — my inbox is always open.
+        </p>
+        <a href="mailto:hello@example.com" class="btn btn-primary">Say hello</a>
+        <div class="social-links">
+          <a href="https://github.com/yourname">GitHub</a>
+          <a href="https://linkedin.com/in/yourname">LinkedIn</a>
+          <a href="https://twitter.com/yourname">Twitter</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Designed &amp; built by Alex Doe · <span id="year"></span></p>
+  </footer>
+
+  <button id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
 </html>
